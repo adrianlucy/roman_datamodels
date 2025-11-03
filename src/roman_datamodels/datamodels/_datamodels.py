@@ -672,3 +672,8 @@ class ExampleCustomProductModel(_RomanDataModel):
 class ExampleDerivedMosaicModel(_RomanDataModel):
     __slots__ = ()
     _node_type = stnode.ExampleDerivedMosaic  # type: ignore[attr-defined]
+
+
+class ExampleSpearPointedImageModel(_RomanDataModel):
+    __slots__ = ()
+    _node_type = stnode.ExampleSpearPointedImage  # type: ignore[attr-defined]
